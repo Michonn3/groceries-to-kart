@@ -25,6 +25,7 @@ class _ImageUploadScreenState extends State<ImageUploadScreen> {
     }
   }
 
+  // Placeholder for future OCR and backend upload; currently prints sample text.
   Future<void> _scanAndUploadImage() async {
     if (_image == null) return;
 
